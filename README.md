@@ -2,6 +2,8 @@
 
 Cursos con lecciones y cuestionarios que funcionan **sin conexión, sin cuentas y sin servidor**. Pensada para colegios, bibliotecas y familias donde internet falla, es caro o no llega.
 
+**[Abrir la aplicación](https://marlon123fabian-netizen.github.io/aula-sin-internet/)** (después de la primera visita funciona sin conexión)
+
 ![Una lección y la lista de lecciones en un celular](docs/captura.png)
 
 ## Qué hace
