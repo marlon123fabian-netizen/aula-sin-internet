@@ -1,0 +1,10 @@
+{
+  "name": "aula-sin-internet",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Cursos con lecciones y cuestionarios que funcionan sin conexión, sin cuentas y sin servidor.",
+  "license": "MIT",
+  "author": "Marlon Fabián Moncaleano Núñez",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test pruebas/*.test.js" }
+}

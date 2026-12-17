@@ -1,0 +1,12 @@
+{
+  "name": "Aula sin Internet",
+  "short_name": "Aula",
+  "description": "Cursos con lecciones y cuestionarios que funcionan sin conexión.",
+  "lang": "es",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8eef7",
+  "theme_color": "#1b2f6b",
+  "icons": [{ "src": "icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
